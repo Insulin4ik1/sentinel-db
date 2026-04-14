@@ -1,5 +1,5 @@
 {
   "version": "1.0.0",
-  "url": "https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/sentinel-db/main/rules.json",
+  "url": "https://raw.githubusercontent.com/Insulin4ik1/sentinel-db/main/rules.json",
   "changelog": "Initial release with base YARA rules"
 }
