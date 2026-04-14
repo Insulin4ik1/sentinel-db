@@ -1,0 +1,89 @@
+[
+  {
+    "name": "EICAR_Test",
+    "description": "EICAR antivirus test file",
+    "strings": ["58354f21503525404150"],
+    "condition": "any"
+  },
+  {
+    "name": "Ransomware_Note",
+    "description": "Common ransomware note strings",
+    "strings": [
+      "Your files have been encrypted",
+      "pay the ransom",
+      "bitcoin",
+      "YOUR_FILES_ARE_ENCRYPTED",
+      "All your files are encrypted",
+      "decrypt your files",
+      "BTC wallet"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "Suspicious_PowerShell",
+    "description": "Obfuscated PowerShell execution",
+    "strings": [
+      "powershell -enc",
+      "powershell -e ",
+      "FromBase64String",
+      "IEX(",
+      "Invoke-Expression",
+      "DownloadString",
+      "Net.WebClient"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "Process_Injection",
+    "description": "Classic process injection API calls",
+    "strings": [
+      "VirtualAllocEx",
+      "WriteProcessMemory",
+      "CreateRemoteThread"
+    ],
+    "condition": "all"
+  },
+  {
+    "name": "Keylogger_Hooks",
+    "description": "Keylogger API usage",
+    "strings": [
+      "SetWindowsHookEx",
+      "GetAsyncKeyState"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "Credential_Theft",
+    "description": "Credential harvesting patterns",
+    "strings": [
+      "lsass.exe",
+      "mimikatz",
+      "sekurlsa",
+      "wce.exe",
+      "fgdump"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "Suspicious_Network",
+    "description": "Suspicious network activity patterns",
+    "strings": [
+      "cmd.exe /c curl",
+      "wget http",
+      "certutil -decode",
+      "bitsadmin /transfer"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "Dropper_Patterns",
+    "description": "Common dropper/downloader patterns",
+    "strings": [
+      "WScript.Shell",
+      "Shell.Application",
+      "CreateObject(\"MSXML2",
+      "ActiveXObject"
+    ],
+    "condition": "any"
+  }
+]
