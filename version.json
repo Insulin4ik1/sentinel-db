@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "url": "https://raw.githubusercontent.com/Insulin4ik1/sentinel-db/main/rules.json",
-  "changelog": "Initial release with base YARA rules"
+  "changelog": "Added advanced detection rules: registry persistence, UAC bypass, anti-debugging, code obfuscation, rootkit behaviors, lateral movement, data exfiltration, and crypto mining patterns"
 }

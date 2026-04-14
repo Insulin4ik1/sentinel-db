@@ -85,5 +85,112 @@
       "ActiveXObject"
     ],
     "condition": "any"
+  },
+  {
+    "name": "Registry_Persistence",
+    "description": "Registry-based persistence mechanisms",
+    "strings": [
+      "HKEY_CURRENT_USER\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "HKEY_LOCAL_MACHINE\\Software\\Microsoft\\Windows\\CurrentVersion\\Run",
+      "HKLM\\SOFTWARE\\Microsoft\\Windows NT\\CurrentVersion\\Winlogon",
+      "CurrentVersion\\Windows\\Load",
+      "CurrentVersion\\Windows\\Run"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "UAC_Bypass",
+    "description": "User Account Control bypass techniques",
+    "strings": [
+      "eventvwr.exe",
+      "fodhelper.exe",
+      "ComputerDefaults.exe",
+      "sdclt.exe",
+      "ms-settings:",
+      "DelegateExecute"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "Anti_Debugging",
+    "description": "Anti-debugging and anti-analysis techniques",
+    "strings": [
+      "IsDebuggerPresent",
+      "CheckRemoteDebuggerPresent",
+      "NtQueryInformationProcess",
+      "OutputDebugString",
+      "FindWindow",
+      "ollydbg",
+      "x64dbg"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "Code_Obfuscation",
+    "description": "Code obfuscation and packing indicators",
+    "strings": [
+      "UPX",
+      "VMProtect",
+      "Themida",
+      "Enigma",
+      "ASPack",
+      "PECompact",
+      "Confuser"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "Rootkit_Behavior",
+    "description": "Rootkit-like behavior patterns",
+    "strings": [
+      "NtSetInformationThread",
+      "ZwSetSystemInformation",
+      "KeServiceDescriptorTable",
+      "PsSetLoadImageNotifyRoutine",
+      "IoCreateDriver"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "Lateral_Movement",
+    "description": "Lateral movement and remote execution",
+    "strings": [
+      "psexec",
+      "wmic /node:",
+      "schtasks /create /s",
+      "at \\\\",
+      "sc \\\\",
+      "winrm invoke",
+      "Invoke-WmiMethod"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "Data_Exfiltration",
+    "description": "Data exfiltration patterns",
+    "strings": [
+      "ftp -s:",
+      "scp ",
+      "sftp ",
+      "rsync ",
+      "rclone",
+      "mega-cmd",
+      "dropbox_uploader"
+    ],
+    "condition": "any"
+  },
+  {
+    "name": "Crypto_Mining",
+    "description": "Cryptocurrency mining indicators",
+    "strings": [
+      "xmrig",
+      "stratum+tcp://",
+      "monero",
+      "cryptonight",
+      "randomx",
+      "--donate-level",
+      "NiceHash"
+    ],
+    "condition": "any"
   }
 ]
